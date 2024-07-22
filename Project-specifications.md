@@ -1,3 +1,3 @@
 > Documents written in Korean.
 
-- [Requirements Specification](https://parkcymil.notion.site/8c2f2d2b590743589469467d0add0a6a?pvs=4)
+- https://parkcymil.notion.site/Naru-Airlines-0729f9656db44fa4891a17f3c0366425
