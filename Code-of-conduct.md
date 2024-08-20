@@ -19,5 +19,5 @@ Some of the rules including those involved in the line operations are subject to
 1. Every flight is designated by its flight number.
 2. Flight number starts with the designator `NR`.
 3. Flight number must be within the following range:
-   - NR100 ~ NR199 : Standard flight
-   - NR200 ~ NR299 : Charter flight
+   - NR100 ~ NR299 : Standard flight
+   - NR300 ~ NR399 : Charter flight
