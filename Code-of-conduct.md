@@ -10,14 +10,14 @@ Some of the rules including those involved in the line operations are subject to
 ## B. Pilot Conduct
 1. A pilot is expected to submit a flight schedule via web-site.
 2. There are 2 types of flight available:
-   - Standard flight
+   - Routine flight
    - Charter flight
-3. In a standard flight, the pilot is expected to fly a standard route.
-4. In a charter flight, the pilot is allowed to fly anywhere.
+3. Pilot is expected to fly a standard route during routine flight.
+4. For a charter flight, route selection is unrestricted.
 
 ## C. Line Operations
 1. Every flight is designated by its flight number.
 2. Flight number starts with the designator `NR`.
 3. Flight number must be within the following range:
-   - NR100 ~ NR299 : Standard flight
+   - NR100 ~ NR299 : Routine flight
    - NR300 ~ NR399 : Charter flight
